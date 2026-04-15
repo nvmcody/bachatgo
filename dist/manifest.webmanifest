@@ -1,0 +1,10 @@
+{
+  "name": "BachatGo",
+  "short_name": "BachatGo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4fbf6",
+  "theme_color": "#0f8a57",
+  "description": "BachatGo personal finance tracker",
+  "icons": []
+}

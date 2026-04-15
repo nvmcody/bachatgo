@@ -1,0 +1,6 @@
+{
+  "appId": "com.bachatgo.app",
+  "appName": "BachatGo",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
